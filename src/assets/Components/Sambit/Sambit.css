@@ -1,0 +1,254 @@
+.sambit-wrapper {
+  background: linear-gradient(180deg, #f9fafb, #eef2ff);
+  padding: 100px 8%;
+  font-family: "Poppins", sans-serif;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sambit-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sambit-shipping {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.sambit-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 16px;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.sambit-text {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.sambit-subtext {
+  font-size: 15px;
+  color: #9ca3af;
+  margin-bottom: 50px;
+}
+
+.sambit-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.sambit-icon-item {
+  background: #ffffff;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+  animation: popIn 0.6s ease-in-out both;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.sambit-icon-item:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.sambit-icon-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f3f4f6;
+  padding: 10px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.sambit-icon-item:hover .sambit-icon-img {
+  transform: scale(1.15) rotate(5deg);
+}
+
+.sambit-icon-item p {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.sambit-routes {
+  text-align: center;
+}
+
+.sambit-routes-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1e293b;
+  position: relative;
+}
+
+.sambit-routes-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.sambit-routes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.sambit-route-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px 20px;
+  width: 100%;
+  max-width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  animation: fadeUp 0.8s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sambit-route-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(180deg, #ffffff, #f9fafc);
+}
+
+.sambit-route-card h3 {
+  font-size: 18px;
+  color: #111827;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.sambit-route-card p {
+  font-size: 15px;
+  color: #6b7280;
+}
+
+@media (max-width: 1024px) {
+  .sambit-title {
+    font-size: 36px;
+  }
+
+  .sambit-icon-item {
+    width: 140px;
+    height: 140px;
+  }
+
+  .sambit-icon-img {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sambit-wrapper {
+    padding: 70px 5%;
+  }
+
+  .sambit-title {
+    font-size: 32px;
+  }
+
+  .sambit-icons {
+    gap: 25px;
+  }
+
+  .sambit-icon-item {
+    width: 120px;
+    height: 120px;
+  }
+
+  .sambit-icon-img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .sambit-routes-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .sambit-wrapper {
+    padding: 60px 4%;
+  }
+
+  .sambit-title {
+    font-size: 26px;
+  }
+
+  .sambit-icons {
+    flex-direction: column;
+  }
+
+  .sambit-icon-item {
+    width: 130px;
+    height: 130px;
+  }
+
+  .sambit-icon-img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .sambit-routes-list {
+    grid-template-columns: 1fr;
+  }
+}

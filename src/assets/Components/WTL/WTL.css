@@ -1,0 +1,60 @@
+.wtl-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 10px auto;
+    padding: 20px;
+    margin-top: 60px;
+  }
+  
+  .wtl-card {
+    background: linear-gradient(180deg, #374151, #1e3a8a);
+    color: #fff;
+    padding: 25px 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .wtl-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  }
+  
+  .wtl-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  
+  .wtl-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+  
+  .wtl-text {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .wtl-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .wtl-btn:hover {
+    background: linear-gradient(90deg, #1d4ed8, #1e40af);
+  }
+  

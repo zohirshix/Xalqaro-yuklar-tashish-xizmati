@@ -1,0 +1,115 @@
+/* 🌍 Umumiy container */
+.section {
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  padding: 100px 8%;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section__container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* 🏷️ Sarlavhalar */
+.section__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.section__title {
+  font-size: 56px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+  transition: all 0.4s ease;
+}
+
+.section__title1 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #1e293b;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+  transition: all 0.4s ease;
+}
+
+.section__item:hover .section__title,
+.section__item:hover .section__title1 {
+  transform: translateY(-5px);
+}
+
+/* 📝 Matn qismi */
+.section__text {
+  width: 70%;
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 22px;
+  font-weight: 500;
+  color: #334155;
+  line-height: 1.7;
+  margin-top: 20px;
+  animation: fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🌐 Responsivlik */
+@media (max-width: 1024px) {
+  .section {
+    padding: 80px 5%;
+  }
+
+  .section__title,
+  .section__title1 {
+    font-size: 48px;
+  }
+
+  .section__text {
+    width: 85%;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 4%;
+  }
+
+  .section__title,
+  .section__title1 {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .section__text {
+    width: 90%;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section__title,
+  .section__title1 {
+    font-size: 32px;
+  }
+
+  .section__text {
+    width: 95%;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
